@@ -1,0 +1,31 @@
+{
+  "title": "How-to guides for early-career scientists",
+  "upload_type": "publication",
+  "publication_type": "other",
+  "description": "<p>Practical guides for Master's students, PhD candidates and new postdocs in the natural sciences, in English and German with the same content. They cover literature research, the use of AI in research and writing, and writing a thesis, with checklists and checked sources.</p><p>Website: <a href=\"https://benk3nobi.github.io/science-guides/\">https://benk3nobi.github.io/science-guides/</a></p>",
+  "creators": [
+    {
+      "name": "Schmitz, Benedikt",
+      "orcid": "0000-0002-4957-7359",
+      "affiliation": "Institut für Teilchenbeschleunigung und Elektromagnetische Felder (TEMF), Technische Universität Darmstadt; Fachbereich Elektrotechnik und Informationstechnik, Hochschule Darmstadt (h_da); European University of Technology (EUt+)"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "keywords": [
+    "literature research",
+    "thesis writing",
+    "generative AI",
+    "research skills",
+    "early-career researchers",
+    "doctoral education"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://benk3nobi.github.io/science-guides/",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-other"
+    }
+  ],
+  "notes": "If you use or adapt these guides, please cite them with the concept DOI 10.5281/zenodo.25616141, which always resolves to the latest version."
+}
