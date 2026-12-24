@@ -6,7 +6,7 @@ Practical guides for Master's students, PhD candidates and new postdocs in the n
 2. **AI in research and writing**: what helps, what is risky, what to declare
 3. **Writing a good thesis**: planning, structure, writing, submission and defence
 
-Read them as a website (GitHub Pages) or as Markdown in [`en/`](en/00-start-here.md) and [`de/`](de/00-start-here.md).
+Read them as a website at **https://benk3nobi.github.io/science-guides/** or as Markdown in [`en/`](en/00-start-here.md) and [`de/`](de/00-start-here.md).
 
 ## Structure
 
