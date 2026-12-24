@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or adapt these guides, please cite them as below."
+type: dataset
+title: "How-to guides for early-career scientists"
+abstract: >-
+  Practical guides for Master's students, PhD candidates and new postdocs in
+  the natural sciences, in English and German with the same content. They
+  cover literature research, the use of AI in research and writing, and
+  writing a thesis, with checklists and checked sources.
+authors:
+  - family-names: Schmitz
+    given-names: Benedikt
+license: CC-BY-4.0
+url: "https://benk3nobi.github.io/science-guides/"
+repository-code: "https://github.com/BenK3nobi/science-guides"
+keywords:
+  - literature research
+  - thesis writing
+  - generative AI
+  - research skills
+  - early-career researchers
+  - doctoral education
