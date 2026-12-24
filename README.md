@@ -1,5 +1,7 @@
 # How-to guides for early-career scientists
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25616141.svg)](https://doi.org/10.5281/zenodo.25616141)
+
 Practical guides for Master's students, PhD candidates and new postdocs in the natural sciences, in English and German with the same content. Three areas:
 
 1. **Literature research**: finding, reading, organising and citing papers
@@ -46,4 +48,6 @@ The build tools in `tools/` (the build script and the page template, including i
 
 Suggested credit when you reuse a guide:
 
-> Benedikt Schmitz, "[guide title]", in *How-to guides for early-career scientists* (2026), CC BY 4.0, [link to the guide or site].
+> Benedikt Schmitz, "[guide title]", in *How-to guides for early-career scientists* (2026), CC BY 4.0, https://doi.org/10.5281/zenodo.25616141.
+
+This DOI always points to the latest version. To cite a specific version, use its own DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.25616141) (v1.0: 10.5281/zenodo.25616142).
