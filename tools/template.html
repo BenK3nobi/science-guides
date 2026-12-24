@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Early-career research guides</title>
+<meta name="author" content="Benedikt Schmitz">
+<meta name="claude:search" content="A bilingual English and German collection of {{GUIDES}} short how-to guides for Master's students, PhD candidates and new postdocs. It covers literature research, responsible use of AI in research and writing, and writing a good thesis, with checklists to tick off. Readers browse by area in a side menu, switch language on any guide, and follow a thesis timeline that says which guide to read when. Similar to a graduate school handbook or study skills wiki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#111418);--ink:light-dark(#16181d,#e8e9ec);--soft:light-dark(#5a606b,#a3a9b4);
+ --band:#12355b;--bandink:#ffffff;--accent:light-dark(#d9482b,#ff7a5c);--pale:light-dark(#edf2f8,#1a2230);--line:light-dark(#d5dbe3,#2b3442)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:"Source Serif 4",Georgia,serif;line-height:1.1}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.band{background:var(--band);color:var(--bandink);padding:18px max(4vw,16px)}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;max-width:1240px;margin:0 auto}
+.brand{font-size:21px;font-weight:700;color:#fff;text-decoration:none}
+.lang{display:flex;gap:6px}
+.lang button,#menubtn{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid #ffffff80;background:transparent;color:#fff;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--band);border-color:#fff}
+.hero{max-width:1240px;margin:0 auto;padding:clamp(20px,4vw,48px) 0 clamp(16px,3vw,32px)}
+.hero h1{font-size:clamp(32px,5vw,52px);margin:0 0 12px;max-width:18ch}
+.hero p{font-size:18px;max-width:62ch;margin:0 0 28px;color:#dfe7f1}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.step{background:#ffffff14;border:1px solid #ffffff30;border-radius:14px;padding:16px}
+.step .when{font-size:14px;color:#c9d6e6}
+.step h3{font-size:24px;margin:2px 0 8px;color:#fff}
+.step .bar{height:10px;border-radius:5px;background:repeating-linear-gradient(135deg,#fff 0 6px,#ffffff70 6px 9px);margin-bottom:12px}
+.step ul{margin:0;padding:0;list-style:none;font-size:15px}
+.step li{margin:6px 0}
+.step a{color:#fff;font-weight:600;text-underline-offset:3px}
+.step p{font-size:15px;margin:0 0 10px;color:#e6edf5}
+.note{font-size:14px;color:#c9d6e6;margin:14px 0 0}
+.note a{color:inherit;text-decoration:underline}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr);gap:clamp(24px,4vw,56px);max-width:1240px;margin:0 auto;padding:28px max(4vw,16px) 64px}
+nav.side{font-size:15px;position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;padding-right:6px}
+nav.side h2{font-size:18px;margin:18px 0 6px}
+nav.side h2 a{color:var(--ink);text-decoration:none}
+nav.side ol{margin:0;padding:0;list-style:none}
+nav.side li a{display:block;padding:5px 10px;border-radius:8px;color:var(--ink);text-decoration:none}
+nav.side li a:hover{background:var(--pale)}
+nav.side a[aria-current=page]{background:var(--pale);font-weight:600;box-shadow:inset 3px 0 0 var(--accent)}
+.home-link{font-weight:600}
+#menubtn{display:none;color:var(--ink);border-color:var(--line);width:100%;margin-bottom:8px}
+@media(max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr)}
+ #menubtn{display:block}
+ nav.side{position:static;max-height:none;display:none;border:1px solid var(--line);border-radius:12px;padding:6px 12px 12px}
+ nav.side.open{display:block}}
+article{max-width:72ch}
+article h1{font-size:clamp(32px,4.5vw,46px);margin:0 0 14px}
+article h2{font-size:26px;margin:36px 0 10px}
+article blockquote{margin:0 0 20px;padding:10px 16px;border-radius:10px;background:var(--pale);color:var(--soft);font-size:15px}
+article blockquote p{margin:4px 0}
+article blockquote a{font-weight:600}
+article strong{font-weight:600}
+article hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+article hr+p:last-child{font-size:15px}
+.scroll{overflow-x:auto;margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:var(--pale);font-weight:600}
+pre{overflow-x:auto;background:var(--pale);padding:14px;border-radius:10px;font-size:14px;line-height:1.35}
+code{overflow-wrap:anywhere;font-size:.92em}
+a.uri{overflow-wrap:anywhere}
+pre code{overflow-wrap:normal}
+li:has(input[type=checkbox]){list-style:none;margin-left:-1.4em}
+li:has(input[type=checkbox]) p{margin:4px 0}
+input[type=checkbox]{width:20px;height:20px;margin:0 10px 0 0;vertical-align:-4px;accent-color:var(--accent)}
+li:has(input:checked){color:var(--soft);text-decoration:line-through}
+.tldr{background:var(--pale);border-radius:12px;padding:4px 18px}
+@media(max-width:600px){table{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="top">
+  <a class="brand" id="brand" href="#en">Early-career research guides</a>
+  <div class="lang" role="group" aria-label="Language / Sprache">
+   <button id="btn-en" type="button" lang="en">English</button>
+   <button id="btn-de" type="button" lang="de">Deutsch</button>
+  </div>
+ </div>
+ <section class="hero" id="hero"></section>
+</header>
+<div class="wrap">
+ <div>
+  <button id="menubtn" type="button" aria-expanded="false" aria-controls="side">All guides</button>
+  <nav class="side" id="side" aria-label="Guides"></nav>
+ </div>
+ <article id="doc"><p>Loading…</p></article>
+</div>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const T = {
+ en: {brand:'Early-career research guides', menu:'All guides', home:'Start here',
+  h1:'Literature, AI and your thesis: practical guides',
+  lead:'{{GUIDES}} short guides for Master\'s students, PhD candidates and new postdocs, each with a summary, common mistakes and sources, and a checklist for every area. Find the phase you are in, then open the guides listed there.',
+  note:'Typical times for a doctorate in Germany, which takes 4.6 years on average in mathematics and the natural sciences (<a href="https://doi.org/10.25656/01:33111" target="_blank" rel="noopener">BuWiK 2025</a>, p. 154). For a Master\'s thesis, compress the same phases into the time your Prüfungsordnung sets, often 6–12 months. © 2026 Benedikt Schmitz. The guides are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.'},
+ de: {brand:'Forschungsleitfäden für den Karrierestart', menu:'Alle Leitfäden', home:'Hier starten',
+  h1:'Literatur, KI und deine Abschlussarbeit: praktische Leitfäden',
+  lead:'{{GUIDES}} kurze Leitfäden für Masterstudierende, Promovierende und neue Postdocs, jeweils mit Kurzfassung, häufigen Fehlern und Quellen, dazu eine Checkliste für jeden Bereich. Such dir die Phase, in der du gerade bist, und öffne die dort genannten Leitfäden.',
+  note:'Typische Zeiten für eine Promotion in Deutschland, die in Mathematik und Naturwissenschaften im Schnitt 4,6 Jahre dauert (<a href="https://doi.org/10.25656/01:33111" target="_blank" rel="noopener">BuWiK 2025</a>, S. 154). Für eine Masterarbeit dieselben Phasen auf die Zeit verdichten, die deine Prüfungsordnung vorgibt, oft 6–12 Monate. © 2026 Benedikt Schmitz. Die Leitfäden stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>.'}
+};
+const STEPS = {
+ en:[['Start','year 1','Read into the field, set up a reference manager, read the Promotionsordnung and the rules on good research practice.',['1','3-1','3-14']],
+     ['Research','years 2–4','Keep up with the literature, keep a lab journal, publish, write methods while you do them.',['1-3','2','3-2','3-15']],
+     ['Writing','last 6–12 months','Outline, draft, revise, make the figures.',['3','2-5','3-7']],
+     ['Finish','last 2 months','Final checks, declarations, submission, defence.',['3-11','2-4','3-12']]],
+ de:[['Start','Jahr 1','Ins Feld einlesen, Literaturverwaltung einrichten, Promotionsordnung und Regeln zur guten wissenschaftlichen Praxis lesen.',['1','3-1','3-14']],
+     ['Forschung','Jahre 2–4','Literatur verfolgen, Laborbuch führen, veröffentlichen, Methoden beim Arbeiten aufschreiben.',['1-3','2','3-2','3-15']],
+     ['Schreiben','letzte 6–12 Monate','Gliederung, Entwurf, Überarbeitung, Abbildungen.',['3','2-5','3-7']],
+     ['Abschluss','letzte 2 Monate','Endkontrolle, Erklärungen, Abgabe, Disputation.',['3-11','2-4','3-12']]]
+};
+const $ = id => document.getElementById(id);
+const store = {get:k=>{try{return localStorage.getItem(k)}catch(e){return null}}, set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function current(){
+ const h = location.hash.slice(1);
+ if (D.pages[h]) return h;
+ const pref = store.get('guides-lang') || ((navigator.language||'').startsWith('de') ? 'de' : 'en');
+ return pref === 'de' ? 'de' : 'en';
+}
+
+function renderNav(lang, id){
+ const areas = D.nav[lang].map(a => `<h2><a href="#${a.id}" ${a.id===id?'aria-current="page"':''}>${esc(a.title)}</a></h2><ol>${
+   a.guides.map(g => `<li><a href="#${g.id}" ${g.id===id?'aria-current="page"':''}>${esc(g.title)}</a></li>`).join('')}</ol>`).join('');
+ $('side').innerHTML = `<ol><li><a class="home-link" href="#${lang}" ${id===lang?'aria-current="page"':''}>${T[lang].home}</a></li></ol>` + areas;
+}
+
+function renderHero(lang, isHome){
+ const hero = $('hero');
+ if (!isHome){ hero.hidden = true; hero.innerHTML=''; return; }
+ hero.hidden = false;
+ const link = r => { const id = `${lang}-${r}`; return `<li><a href="#${id}">${esc(D.pages[id].title)}</a></li>`; };
+ hero.innerHTML = `<h1>${T[lang].h1}</h1><p>${T[lang].lead}</p><div class="steps">${
+   STEPS[lang].map(([name,when,tasks,refs]) => `<div class="step"><div class="bar" aria-hidden="true"></div><div class="when">${when}</div><h3>${name}</h3><p>${tasks}</p><ul>${refs.map(link).join('')}</ul></div>`).join('')
+ }</div><p class="note">${T[lang].note}</p>`;
+}
+
+function renderDoc(id, lang, isHome){
+ const doc = $('doc');
+ doc.innerHTML = D.pages[id].html;
+ if (isHome){
+   // the guide list and the timeline are shown in the header steps; drop their duplicates
+   const h2 = [...doc.querySelectorAll('h2')];
+   if (h2.length > 2){ let n = h2[0]; while (n && n !== h2[2]){ const nx = n.nextElementSibling; n.remove(); n = nx; } }
+ }
+ for (const t of doc.querySelectorAll('table')){ const w = document.createElement('div'); w.className='scroll'; t.before(w); w.append(t); }
+ const p = [...doc.querySelectorAll('p')].find(x => /^(TL;DR|Kurzfassung)$/.test(x.textContent.trim()));
+ if (p && p.nextElementSibling?.tagName === 'UL'){ const box = document.createElement('div'); box.className='tldr'; p.before(box); box.append(p, p.nextElementSibling); }
+ doc.querySelectorAll('input[type=checkbox]').forEach((c,i) => {
+   c.disabled = false; c.id = `${id}-check-${i}`;
+   c.setAttribute('aria-label', c.parentElement.textContent.trim());
+   c.checked = store.get(c.id) === '1';
+   c.addEventListener('change', () => store.set(c.id, c.checked ? '1' : '0'));
+ });
+}
+
+function show(){
+ const id = current();
+ const lang = id.slice(0,2);
+ const isHome = id === lang;
+ store.set('guides-lang', lang);
+ document.documentElement.lang = lang;
+ $('brand').textContent = T[lang].brand; $('brand').href = '#' + lang;
+ $('menubtn').textContent = T[lang].menu; $('side').setAttribute('aria-label', T[lang].menu);
+ for (const l of ['en','de']) $('btn-'+l).setAttribute('aria-pressed', String(l===lang));
+ renderHero(lang, isHome); renderNav(lang, id); renderDoc(id, lang, isHome);
+ $('side').classList.remove('open'); $('menubtn').setAttribute('aria-expanded','false');
+ document.title = isHome ? T[lang].brand : `${D.pages[id].title} · ${T[lang].brand}`;
+ window.scrollTo(0,0);
+}
+
+function switchLang(to){
+ const id = current();
+ const target = to + id.slice(2);
+ location.hash = D.pages[target] ? target : to;
+}
+
+$('btn-en').addEventListener('click', () => switchLang('en'));
+$('btn-de').addEventListener('click', () => switchLang('de'));
+$('menubtn').addEventListener('click', () => {
+ const open = $('side').classList.toggle('open');
+ $('menubtn').setAttribute('aria-expanded', String(open));
+});
+addEventListener('hashchange', show);
+show();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Built output: GitHub Actions builds the site on every push
+site/
+share/
+
+# Internal working files: not for a public repository
+CLAUDE.md
+REVIEW-*.md
+TODO.md
+ROADMAP.md
+drafts/
+
+# Editor and system files
+.DS_Store
+*~
+__pycache__/
