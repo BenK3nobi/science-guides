@@ -39,6 +39,11 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .step p{font-size:15px;margin:0 0 10px;color:#e6edf5}
 .note{font-size:14px;color:#c9d6e6;margin:14px 0 0}
 .note a{color:inherit;text-decoration:underline}
+.note a.doi-badge{display:inline-flex;vertical-align:middle;margin-left:2px;border-radius:4px;overflow:hidden;font:600 12px/1 system-ui,sans-serif;text-decoration:none;color:#fff;box-shadow:0 0 0 1px #ffffff40}
+.doi-badge span{padding:4px 7px}
+.doi-badge span:first-child{background:#555}
+.doi-badge span:last-child{background:#0a6ab7}
+.doi-badge:hover span,.doi-badge:focus-visible span{text-decoration:underline}
 @media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
 .wrap{display:grid;grid-template-columns:270px minmax(0,1fr);gap:clamp(24px,4vw,56px);max-width:1240px;margin:0 auto;padding:28px max(4vw,16px) 64px}
@@ -108,11 +113,11 @@ const T = {
  en: {brand:'Early-career research guides', menu:'All guides', home:'Start here',
   h1:'Literature, AI and your thesis: practical guides',
   lead:'{{GUIDES}} short guides for Master\'s students, PhD candidates and new postdocs, each with a summary, common mistakes and sources, and a checklist for every area. Find the phase you are in, then open the guides listed there.',
-  note:'Typical times for a doctorate in Germany, which takes 4.6 years on average in mathematics and the natural sciences (<a href="https://doi.org/10.25656/01:33111" target="_blank" rel="noopener">BuWiK 2025</a>, p. 154). For a Master\'s thesis, compress the same phases into the time your Prüfungsordnung sets, often 6–12 months. © 2026 Benedikt Schmitz. The guides are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. To cite them, use doi:<a href="https://doi.org/10.5281/zenodo.25616141" target="_blank" rel="noopener">10.5281/zenodo.25616141</a>.'},
+  note:'Typical times for a doctorate in Germany, which takes 4.6 years on average in mathematics and the natural sciences (<a href="https://doi.org/10.25656/01:33111" target="_blank" rel="noopener">BuWiK 2025</a>, p. 154). For a Master\'s thesis, compress the same phases into the time your Prüfungsordnung sets, often 6–12 months. © 2026 Benedikt Schmitz. The guides are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. To cite them, use the DOI <a class="doi-badge" aria-label="10.5281/zenodo.25616141" href="https://doi.org/10.5281/zenodo.25616141" target="_blank" rel="noopener"><span>DOI</span><span>10.5281/zenodo.25616141</span></a>'},
  de: {brand:'Forschungsleitfäden für den Karrierestart', menu:'Alle Leitfäden', home:'Hier starten',
   h1:'Literatur, KI und deine Abschlussarbeit: praktische Leitfäden',
   lead:'{{GUIDES}} kurze Leitfäden für Masterstudierende, Promovierende und neue Postdocs, jeweils mit Kurzfassung, häufigen Fehlern und Quellen, dazu eine Checkliste für jeden Bereich. Such dir die Phase, in der du gerade bist, und öffne die dort genannten Leitfäden.',
-  note:'Typische Zeiten für eine Promotion in Deutschland, die in Mathematik und Naturwissenschaften im Schnitt 4,6 Jahre dauert (<a href="https://doi.org/10.25656/01:33111" target="_blank" rel="noopener">BuWiK 2025</a>, S. 154). Für eine Masterarbeit dieselben Phasen auf die Zeit verdichten, die deine Prüfungsordnung vorgibt, oft 6–12 Monate. © 2026 Benedikt Schmitz. Die Leitfäden stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Zum Zitieren: doi:<a href="https://doi.org/10.5281/zenodo.25616141" target="_blank" rel="noopener">10.5281/zenodo.25616141</a>.'}
+  note:'Typische Zeiten für eine Promotion in Deutschland, die in Mathematik und Naturwissenschaften im Schnitt 4,6 Jahre dauert (<a href="https://doi.org/10.25656/01:33111" target="_blank" rel="noopener">BuWiK 2025</a>, S. 154). Für eine Masterarbeit dieselben Phasen auf die Zeit verdichten, die deine Prüfungsordnung vorgibt, oft 6–12 Monate. © 2026 Benedikt Schmitz. Die Leitfäden stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Zum Zitieren nutze die DOI <a class="doi-badge" aria-label="10.5281/zenodo.25616141" href="https://doi.org/10.5281/zenodo.25616141" target="_blank" rel="noopener"><span>DOI</span><span>10.5281/zenodo.25616141</span></a>'}
 };
 const STEPS = {
  en:[['Start','year 1','Read into the field, set up a reference manager, read the Promotionsordnung and the rules on good research practice.',['1','3-1','3-14']],
