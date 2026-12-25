@@ -49,7 +49,7 @@
 - GDPR Art. 28 (processor): https://gdpr-info.eu/art-28-gdpr/
 - GDPR Chapter V (transfers to third countries): https://gdpr-info.eu/chapter-5/
 - Elsevier, Generative AI policies for journals: https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals
-- Springer Nature, Using AI in peer review: https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-peer-review
+- Springer Nature, AI Use in Peer Review: https://www.springernature.com/gp/policies/editorial-policies/using-ai-in-peer-review
 - European Commission, ERA Forum (2026). Living guidelines on the responsible use of generative AI in research, 4. Fassung, Oktober 2026: https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/artificial-intelligence-ai-science_en
 - GWDG, KI-Dienste für die Forschung: https://gwdg.de/services/application-services/ai-services/
 
