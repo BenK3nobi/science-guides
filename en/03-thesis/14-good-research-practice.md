@@ -41,11 +41,11 @@ Search for "gute wissenschaftliche Praxis" and your university's name. The regul
 | University | Regulation (checked December 2026) | Worth knowing for doctoral candidates |
 |------------|-------------------------------------|----------------------------------------|
 | FU Berlin | Satzung zur Sicherung der guten wissenschaftlichen Praxis, FU-Mitteilungen 2/2024 (13 February 2024) | Doctoral candidates should attend at least one course on good research practice before submitting the dissertation |
-| Universität Freiburg | Ordnung zur Sicherung der Redlichkeit in der Wissenschaft (1 June 2022) | Central, confidential ombuds procedure for doctoral candidates and supervisors, run with the graduate centre GraCe |
+| Universität Freiburg | Ordnung der Albert-Ludwigs-Universität zur Sicherung der Redlichkeit in der Wissenschaft (1 June 2022) | Central, confidential ombuds procedure for doctoral candidates and supervisors, run with the graduate centre GraCe |
 | Universität Göttingen | Ordnung zur Sicherung guter wissenschaftlicher Praxis 2026, based on the DFG Code 2019 | Ombudsstelle with confidential advice on questions and conflicts about good research practice |
 | KIT | Satzung zur Sicherung guter wissenschaftlicher Praxis am KIT (30 September 2021) | Implements the DFG Code as legally binding; local ombudspersons |
 | FAU Erlangen-Nürnberg | Satzung zur Sicherung guter wissenschaftlicher Praxis und zum Umgang mit wissenschaftlichem Fehlverhalten (2017, last amended 9 March 2022) | Implements all 19 guidelines; ombudsperson and ombuds procedure |
-| TU Darmstadt | Satzung zur Sicherung guter wissenschaftlicher Praxis (Senate decision 13 July 2022) | Independent ombudspersons advise all members of the university |
+| TU Darmstadt | Two Satzungen: Grundsätze zur Sicherung guter wissenschaftlicher Praxis an der Technischen Universität Darmstadt; Verfahren bei Verdacht auf wissenschaftliches Fehlverhalten (Senate decision 13 July 2022) | Independent ombudspersons advise all members of the university |
 | TU Dresden | Satzung zur Sicherung guter wissenschaftlicher Praxis, with a guidance page | Guidance also covers AI rules in doctoral regulations |
 | Universität Duisburg-Essen | Grundsätze für die Sicherung guter wissenschaftlicher Praxis (2023) | Graduate Center Plus runs regular introductory workshops on good research practice |
 | Universität Hamburg | Satzung zur Sicherung guter wissenschaftlicher Praxis | Office for ombuds matters advises on all concerns |

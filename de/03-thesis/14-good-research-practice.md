@@ -41,11 +41,11 @@ Suche nach „gute wissenschaftliche Praxis“ und dem Namen deiner Hochschule. 
 | Hochschule | Regelung (geprüft im Dezember 2026) | Wichtig für Promovierende |
 |------------|--------------------------------------|---------------------------|
 | FU Berlin | Satzung zur Sicherung der guten wissenschaftlichen Praxis, FU-Mitteilungen 2/2024 (13. Februar 2024) | Promovierende sollen vor Einreichung der Dissertation mindestens einen Kurs zur guten wissenschaftlichen Praxis besucht haben |
-| Universität Freiburg | Ordnung zur Sicherung der Redlichkeit in der Wissenschaft (1. Juni 2022) | Zentrales, vertrauliches Ombudsverfahren für Promovierende und Betreuende, zusammen mit dem Graduiertenzentrum GraCe |
+| Universität Freiburg | Ordnung der Albert-Ludwigs-Universität zur Sicherung der Redlichkeit in der Wissenschaft (1. Juni 2022) | Zentrales, vertrauliches Ombudsverfahren für Promovierende und Betreuende, zusammen mit dem Graduiertenzentrum GraCe |
 | Universität Göttingen | Ordnung zur Sicherung guter wissenschaftlicher Praxis 2026, in Anlehnung an den DFG-Kodex 2019 | Ombudsstelle mit vertraulicher Beratung bei Fragen und Konflikten zur guten wissenschaftlichen Praxis |
 | KIT | Satzung zur Sicherung guter wissenschaftlicher Praxis am KIT (30. September 2021) | Setzt den DFG-Kodex rechtsverbindlich um; lokale Ombudspersonen |
 | FAU Erlangen-Nürnberg | Satzung zur Sicherung guter wissenschaftlicher Praxis und zum Umgang mit wissenschaftlichem Fehlverhalten (2017, zuletzt geändert am 9. März 2022) | Setzt alle 19 Leitlinien um; Ombudsperson und Ombudsverfahren |
-| TU Darmstadt | Satzung zur Sicherung guter wissenschaftlicher Praxis (Senatsbeschluss vom 13. Juli 2022) | Unabhängige Ombudspersonen beraten alle Mitglieder der Universität |
+| TU Darmstadt | Zwei Satzungen: Grundsätze zur Sicherung guter wissenschaftlicher Praxis an der Technischen Universität Darmstadt; Verfahren bei Verdacht auf wissenschaftliches Fehlverhalten (Senatsbeschluss vom 13. Juli 2022) | Unabhängige Ombudspersonen beraten alle Mitglieder der Universität |
 | TU Dresden | Satzung zur Sicherung guter wissenschaftlicher Praxis, mit Hinweisseite | Die Hinweise behandeln auch KI-Regeln in Promotionsordnungen |
 | Universität Duisburg-Essen | Grundsätze für die Sicherung guter wissenschaftlicher Praxis (2023) | Das Graduate Center Plus bietet regelmäßig Einführungsworkshops zur guten wissenschaftlichen Praxis an |
 | Universität Hamburg | Satzung zur Sicherung guter wissenschaftlicher Praxis | Geschäftsstelle für Ombudsangelegenheiten berät zu allen Anliegen |
