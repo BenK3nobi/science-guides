@@ -31,7 +31,7 @@ For each paper, state who did what. The Contributor Roles Taxonomy (CRediT) defi
 
 **Reuse rights**
 
-Your published papers are covered by the publisher's licence. Open-access papers under CC BY may be reused with citation. For other journals, check the publisher's rules for authors; many allow reuse in a thesis. Jisc's Open policy finder lists the policies of many journals. Keep the permission with your thesis files, and mark reused text with a citation (see [1.10](../01-literature/10-citing-and-avoiding-plagiarism.md)).
+Your published papers are covered by the publisher's licence. Open-access papers under CC BY may be reused with citation. For other journals, check the publisher's rules for authors; many allow reuse in a thesis. APS (Physical Review), for example, lets you use your article in your thesis without asking, as long as the citation and the APS copyright line appear on the pages concerned. Jisc's Open policy finder lists the policies of many journals. Keep the permission with your thesis files, and mark reused text with a citation (see [1.10](../01-literature/10-citing-and-avoiding-plagiarism.md)).
 
 **Timeline risk**
 
@@ -47,6 +47,7 @@ Peer review takes time you do not control. Plan which papers must be accepted by
 **Sources** (checked December 2026):
 - CRediT, Contributor Roles Taxonomy (ANSI/NISO Z39.104-2022): https://credit.niso.org/
 - Jisc, Open policy finder: https://openpolicyfinder.jisc.ac.uk/
+- APS, Copyright FAQ for Physical Review authors: https://journals.aps.org/copyrightFAQ.html
 - DFG Code, German and English, version 1.2: https://zenodo.org/records/14281892
 
 ---

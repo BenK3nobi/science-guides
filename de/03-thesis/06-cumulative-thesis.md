@@ -31,7 +31,7 @@ Gib für jeden Artikel an, wer was getan hat. Die Contributor Roles Taxonomy (CR
 
 **Rechte zur Wiederverwendung**
 
-Für deine veröffentlichten Artikel gilt die Lizenz des Verlags. Open-Access-Artikel unter CC BY dürfen mit Quellenangabe wiederverwendet werden. Bei anderen Zeitschriften prüfe die Regeln des Verlags für Autor\*innen; viele erlauben die Verwendung in einer Dissertation. Der Open policy finder von Jisc listet die Richtlinien vieler Zeitschriften. Bewahre die Erlaubnis bei deinen Unterlagen auf und kennzeichne übernommenen Text mit einer Quellenangabe (siehe [1.10](../01-literature/10-citing-and-avoiding-plagiarism.md)).
+Für deine veröffentlichten Artikel gilt die Lizenz des Verlags. Open-Access-Artikel unter CC BY dürfen mit Quellenangabe wiederverwendet werden. Bei anderen Zeitschriften prüfe die Regeln des Verlags für Autor\*innen; viele erlauben die Verwendung in einer Dissertation. Die APS (Physical Review) etwa erlaubt dir, deinen Artikel ohne Anfrage in der Dissertation zu verwenden, wenn die Quellenangabe und der Copyright-Vermerk der APS auf den betreffenden Seiten stehen. Der Open policy finder von Jisc listet die Richtlinien vieler Zeitschriften. Bewahre die Erlaubnis bei deinen Unterlagen auf und kennzeichne übernommenen Text mit einer Quellenangabe (siehe [1.10](../01-literature/10-citing-and-avoiding-plagiarism.md)).
 
 **Risiko im Zeitplan**
 
@@ -47,6 +47,7 @@ Begutachtung braucht Zeit, die du nicht steuerst. Plane, welche Artikel bis zur 
 **Quellen** (geprüft im Dezember 2026):
 - CRediT, Contributor Roles Taxonomy (ANSI/NISO Z39.104-2022): https://credit.niso.org/
 - Jisc, Open policy finder: https://openpolicyfinder.jisc.ac.uk/
+- APS, Copyright-FAQ für Autor\*innen von Physical Review: https://journals.aps.org/copyrightFAQ.html
 - DFG-Kodex, Deutsch und Englisch, Version 1.2: https://zenodo.org/records/14281892
 
 ---
