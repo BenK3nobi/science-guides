@@ -50,4 +50,4 @@ Suggested credit when you reuse a guide:
 
 > Benedikt Schmitz, "[guide title]", in *How-to guides for early-career scientists* (2026), CC BY 4.0, https://doi.org/10.5281/zenodo.25616141.
 
-This DOI always points to the latest version. To cite a specific version, use its own DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.25616141) (v1.0: 10.5281/zenodo.25616142).
+This DOI always points to the latest version. To cite a specific version, use its own DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.25616141) (v1.0: 10.5281/zenodo.25616142; v1.1: 10.5281/zenodo.25649938).
