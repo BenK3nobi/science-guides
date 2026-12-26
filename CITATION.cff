@@ -27,6 +27,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25616142
     description: "Version 1.0"
+  - type: doi
+    value: 10.5281/zenodo.25649938
+    description: "Version 1.1"
 url: "https://benk3nobi.github.io/science-guides/"
 repository-code: "https://github.com/BenK3nobi/science-guides"
 keywords:
