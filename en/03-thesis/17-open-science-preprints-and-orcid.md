@@ -27,7 +27,7 @@ Open science means making research outputs (papers, data, code, methods) openly 
 
 A preprint is a version of a paper made public before peer review (see the glossary in [Start here](../00-start-here.md)).
 
-- Benefits: your result is public and dated early, readers can comment, and the version is free for everyone. In physics, mathematics and computer science, posting on arXiv is standard; biology has bioRxiv, medicine medRxiv.
+- Benefits: your result is public and dated early, readers can comment, and the version is free for everyone. In physics, mathematics and computer science, posting on arXiv is standard; biology has bioRxiv, medicine medRxiv, chemistry ChemRxiv.
 - Check first: whether your target journal accepts papers already posted as preprints (policies differ between journals and fields), and whether all co-authors and your supervisor agree. Unpublished data that belong to a project partner or are under a contract need permission.
 - arXiv in practice (as of December 2026):
   - New submitters may need an endorsement from an established author before their first submission to a category; an institutional e-mail address helps. Endorsement is not peer review.
@@ -75,7 +75,7 @@ The San Francisco Declaration on Research Assessment (DORA) recommends not using
 - Jisc, Open Policy Finder: https://openpolicyfinder.jisc.ac.uk/
 - § 38 UrhG (German Copyright Act): https://www.gesetze-im-internet.de/urhg/__38.html
 - cOAlition S, Rights Retention Strategy: https://www.coalition-s.org/rights-retention-strategy/
-- Directory of Open Access Journals: https://doaj.org/ ; bioRxiv: https://www.biorxiv.org/ ; medRxiv: https://www.medrxiv.org/
+- Directory of Open Access Journals: https://doaj.org/ ; bioRxiv: https://www.biorxiv.org/ ; medRxiv: https://www.medrxiv.org/ ; ChemRxiv: https://chemrxiv.org/
 - DORA, San Francisco Declaration on Research Assessment: https://sfdora.org/read/
 
 ---

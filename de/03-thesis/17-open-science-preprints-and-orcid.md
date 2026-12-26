@@ -27,7 +27,7 @@ Open Science heißt, Forschungsergebnisse (Artikel, Daten, Code, Methoden) wo m�
 
 Ein Preprint ist eine Fassung eines Artikels, die vor der Begutachtung veröffentlicht wird (siehe Glossar in [Hier starten](../00-start-here.md)).
 
-- Vorteile: Dein Ergebnis ist früh öffentlich und datiert, Lesende können kommentieren, und die Fassung ist für alle frei. In Physik, Mathematik und Informatik ist arXiv Standard; die Biologie hat bioRxiv, die Medizin medRxiv.
+- Vorteile: Dein Ergebnis ist früh öffentlich und datiert, Lesende können kommentieren, und die Fassung ist für alle frei. In Physik, Mathematik und Informatik ist arXiv Standard; die Biologie hat bioRxiv, die Medizin medRxiv, die Chemie ChemRxiv.
 - Vorher prüfen: ob deine Zielzeitschrift Artikel annimmt, die schon als Preprint vorliegen (die Regeln unterscheiden sich zwischen Zeitschriften und Fächern), und ob alle Mitautor\*innen und deine Betreuung einverstanden sind. Unveröffentlichte Daten, die einem Projektpartner gehören oder unter einen Vertrag fallen, brauchen eine Erlaubnis.
 - arXiv in der Praxis (Stand Dezember 2026):
   - Neue Einreichende brauchen vor der ersten Einreichung in einer Kategorie eventuell eine Befürwortung (Endorsement) durch eine etablierte Person; eine E-Mail-Adresse der Einrichtung hilft. Endorsement ist keine Begutachtung.
@@ -75,7 +75,7 @@ Die San Francisco Declaration on Research Assessment (DORA) empfiehlt, zeitschri
 - Jisc, Open Policy Finder: https://openpolicyfinder.jisc.ac.uk/
 - § 38 UrhG: https://www.gesetze-im-internet.de/urhg/__38.html
 - cOAlition S, Rights Retention Strategy: https://www.coalition-s.org/rights-retention-strategy/
-- Directory of Open Access Journals: https://doaj.org/ ; bioRxiv: https://www.biorxiv.org/ ; medRxiv: https://www.medrxiv.org/
+- Directory of Open Access Journals: https://doaj.org/ ; bioRxiv: https://www.biorxiv.org/ ; medRxiv: https://www.medrxiv.org/ ; ChemRxiv: https://chemrxiv.org/
 - DORA, San Francisco Declaration on Research Assessment: https://sfdora.org/read/
 
 ---
