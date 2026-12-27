@@ -29,7 +29,7 @@ Write the methods while you set up the experiment or simulation, and draft resul
 
 **Example: the last 12 months of a PhD**
 
-```
+```{.timeline aria-hidden="true"}
 Month                       1  2  3  4  5  6  7  8  9 10 11 12
 Outline, agree structure  ███  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
 Methods chapter             ·██████  ·  ·  ·  ·  ·  ·  ·  ·  ·
@@ -45,7 +45,25 @@ Milestones                  A  ·  ·  ·  ·  ·  ·  ·  B  ·  C  D
 ```
 
 Key: `███` = your own writing, `░░░` = waiting for feedback (work on another chapter meanwhile), `~~~` = buffer, `·` = nothing planned.
-Milestones: **A** outline agreed, **B** first full draft, **C** final draft, **D** submission.
+Milestones: **A** outline agreed (month 1), **B** first full draft (month 9), **C** final draft (month 11), **D** submission (month 12).
+
+<details>
+<summary>The same plan as a table</summary>
+
+| Phase | Months |
+|-------|--------|
+| Outline, agree structure | 1 |
+| Methods chapter | 2–3 |
+| Results chapters | 3–6 |
+| Supervisor feedback (write the next chapter meanwhile) | 4, 7, 9–10 |
+| Background / theory | 5–6 |
+| Introduction, discussion | 7–8 |
+| Final figures | 8–9 |
+| Revisions | 10–11 |
+| Abstract, final checks | 11 |
+| Buffer, printing | 12 |
+
+</details>
 
 While a chapter is with your supervisor, you write the next one, so the feedback rows overlap with the writing rows.
 

@@ -29,7 +29,7 @@ Schreib die Methoden, während du Experiment oder Simulation aufbaust, und entwi
 
 **Beispiel: die letzten 12 Monate einer Promotion**
 
-```
+```{.timeline aria-hidden="true"}
 Monat                       1  2  3  4  5  6  7  8  9 10 11 12
 Gliederung abstimmen      ███  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·  ·
 Methodenkapitel             ·██████  ·  ·  ·  ·  ·  ·  ·  ·  ·
@@ -45,7 +45,25 @@ Meilensteine                A  ·  ·  ·  ·  ·  ·  ·  B  ·  C  D
 ```
 
 Legende: `███` = eigenes Schreiben, `░░░` = Warten auf Rückmeldung (in der Zeit an einem anderen Kapitel arbeiten), `~~~` = Puffer, `·` = nichts geplant.
-Meilensteine: **A** Gliederung abgestimmt, **B** erster vollständiger Entwurf, **C** Endfassung, **D** Abgabe.
+Meilensteine: **A** Gliederung abgestimmt (Monat 1), **B** erster vollständiger Entwurf (Monat 9), **C** Endfassung (Monat 11), **D** Abgabe (Monat 12).
+
+<details>
+<summary>Derselbe Plan als Tabelle</summary>
+
+| Phase | Monate |
+|-------|--------|
+| Gliederung abstimmen | 1 |
+| Methodenkapitel | 2–3 |
+| Ergebniskapitel | 3–6 |
+| Rückmeldung Betreuung (in der Zeit am nächsten Kapitel schreiben) | 4, 7, 9–10 |
+| Grundlagen / Theorie | 5–6 |
+| Einleitung, Diskussion | 7–8 |
+| Endgültige Abbildungen | 8–9 |
+| Überarbeitung | 10–11 |
+| Abstract, Endkontrolle | 11 |
+| Puffer, Druck | 12 |
+
+</details>
 
 Während ein Kapitel bei deiner Betreuung liegt, schreibst du am nächsten, deshalb überlappen die Rückmeldungszeilen mit den Schreibzeilen.
 

@@ -34,8 +34,10 @@ def route_of(path: Path) -> str:
 
 
 def md_to_html(text: str) -> str:
-    return subprocess.run(["pandoc", "-f", "markdown+lists_without_preceding_blankline+task_lists+autolink_bare_uris-smart", "-t", "html", "--wrap=none"],
+    html = subprocess.run(["pandoc", "-f", "markdown+lists_without_preceding_blankline+task_lists+autolink_bare_uris-smart", "-t", "html", "--wrap=none"],
                           input=text, capture_output=True, text=True, check=True).stdout
+    # pandoc 2.9 wraps <summary> in <p>, which breaks a <details> block; <summary> must be its first child.
+    return re.sub(r"<p>(<summary>.*?</summary>)</p>", r"\1", html)
 
 
 def broken_emphasis(html: str) -> list:

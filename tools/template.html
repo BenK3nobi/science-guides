@@ -18,7 +18,7 @@ html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.brand{font-family:"Source Serif 4",Georgia,serif;line-height:1.1}
 a{color:var(--accent)}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .band{background:var(--band);color:var(--bandink);padding:18px max(4vw,16px)}
 .top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;max-width:1240px;margin:0 auto}
 .brand{font-size:21px;font-weight:700;color:#fff;text-decoration:none}
@@ -83,6 +83,8 @@ li:has(input[type=checkbox]) p{margin:4px 0}
 input[type=checkbox]{width:20px;height:20px;margin:0 10px 0 0;vertical-align:-4px;accent-color:var(--accent)}
 li:has(input:checked){color:var(--soft);text-decoration:line-through}
 .tldr{background:var(--pale);border-radius:12px;padding:4px 18px}
+article details{margin:16px 0}
+article summary{cursor:pointer;font-weight:600;padding:10px 0;color:var(--accent)}
 @media(max-width:600px){table{font-size:13px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
