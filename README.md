@@ -21,6 +21,7 @@ de/…                         the same files in German
 templates/en/, templates/de/  literature matrix, AI log, AI declaration, note for a draft
 tools/build_site.py          builds site/index.html from en/ and de/, copies templates/ to site/
 tools/template.html          page template
+tools/check_links.py         checks every web link
 ```
 
 ## Building the site
@@ -31,7 +32,15 @@ Requirements: Python 3 and pandoc 2.9.2.1 (newer pandoc versions are untested).
 python3 tools/build_site.py
 ```
 
-This writes `site/index.html`, a single page that works offline. The build stops if the English and German guides differ in number, or on broken emphasis, wrong quotation marks (German „…“, English "…") or unescaped gender stars. A push to `main` builds and deploys the site through `.github/workflows/pages.yml`.
+This writes `site/index.html`, a single page that works offline, and copies `templates/` to `site/templates/`. The build stops if the English and German guides differ in number, if the two template folders hold different files, if a guide links to a missing template, or on broken emphasis, wrong quotation marks (German „…“, English "…") or unescaped gender stars. A push to `main` builds and deploys the site through `.github/workflows/pages.yml`.
+
+## Checking links
+
+```bash
+python3 tools/check_links.py
+```
+
+Checks every web link in `en/`, `de/`, `templates/` and this README (Python standard library only, about 5 seconds). DOIs are checked in the doi.org register. The report lists broken links, links that moved to another site, and links to sites that refuse scripts, which need a check in a browser. The exit code is 1 only if a link is broken.
 
 ## Conventions
 
