@@ -48,7 +48,7 @@ AI can help you find a word or fix grammar. Keep a short list of the corrections
 
 **Sources** (checked December 2026):
 - European Commission, ERA Forum (2026). Living guidelines on the responsible use of generative AI in research, 4th version, October 2026: https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/artificial-intelligence-ai-science_en
-- UCL Doctoral School, Transparency on authorship and generative AI: https://www.ucl.ac.uk/doctoral-school/transparency-authorship-and-generative-ai-doctoral-research
+- UCL Doctoral School, Transparency on Authorship and Generative AI in Doctoral Research: https://www.ucl.ac.uk/study/doctoral-school/regulations/essential-procedures-and-policies/transparency-authorship-and-generative-ai-doctoral-research
 
 ---
 

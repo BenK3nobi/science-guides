@@ -18,6 +18,8 @@
 | 2 | [AI in research and writing](02-ai/README.md) | before you first use an AI tool for your work |
 | 3 | [Writing a good thesis](03-thesis/README.md) | at the start of the thesis, not only at the end |
 
+Templates to download, each explained in its guide: [literature matrix (CSV)](https://benk3nobi.github.io/science-guides/templates/en/literature-matrix.csv) for [1.6](01-literature/06-notes-that-turn-into-text.md), [AI declaration (Markdown)](https://benk3nobi.github.io/science-guides/templates/en/ai-declaration.md) for [2.4](02-ai/04-disclosure-and-declarations.md), [AI log (CSV)](https://benk3nobi.github.io/science-guides/templates/en/ai-log.csv) for [2.8](02-ai/08-keep-an-ai-log.md), [note to send with a draft (Markdown)](https://benk3nobi.github.io/science-guides/templates/en/supervisor-draft-note.md) for [3.10](03-thesis/10-working-with-your-supervisor.md).
+
 ## A thesis timeline: which guide when
 
 | Phase | Typical time (PhD) | Main tasks | Guides |

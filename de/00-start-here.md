@@ -18,6 +18,8 @@
 | 2 | [KI in Forschung und Schreiben](02-ai/README.md) | bevor du zum ersten Mal ein KI-Werkzeug für deine Arbeit nutzt |
 | 3 | [Eine gute Abschlussarbeit schreiben](03-thesis/README.md) | zu Beginn der Arbeit, nicht erst am Ende |
 
+Vorlagen zum Herunterladen, jeweils im Leitfaden erklärt: [Literaturmatrix (CSV)](https://benk3nobi.github.io/science-guides/templates/de/literature-matrix.csv) zu [1.6](01-literature/06-notes-that-turn-into-text.md), [Erklärung zur KI-Nutzung (Markdown)](https://benk3nobi.github.io/science-guides/templates/de/ai-declaration.md) zu [2.4](02-ai/04-disclosure-and-declarations.md), [KI-Protokoll (CSV)](https://benk3nobi.github.io/science-guides/templates/de/ai-log.csv) zu [2.8](02-ai/08-keep-an-ai-log.md), [Notiz zu einem Entwurf (Markdown)](https://benk3nobi.github.io/science-guides/templates/de/supervisor-draft-note.md) zu [3.10](03-thesis/10-working-with-your-supervisor.md).
+
 ## Zeitplan einer Abschlussarbeit: welcher Leitfaden wann
 
 | Phase | Typische Zeit (Promotion) | Hauptaufgaben | Leitfäden |

@@ -6,4 +6,4 @@ Bevor du sie nutzt: Prüfe, ob deine Promotionsordnung, Prüfungsordnung oder di
 
 ---
 
-Ich habe [Werkzeug, Modell/Version] im Zeitraum [Daten] für [Zweck, z. B. sprachliche Überarbeitung der Kapitel 2–4 und Fehlersuche in Auswerteskripten] genutzt. Alle Inhalte, Ergebnisse und Schlussfolgerungen sind meine eigenen. Ich habe alle KI-gestützten Texte und Codes [wie, z. B. am Originaltext und mit Testfällen] geprüft und übernehme die volle Verantwortung dafür.
+Ich habe [Werkzeug, Modell/Version] im Zeitraum [Daten] für [Zweck, z. B. sprachliche Überarbeitung der Kapitel 2–4 und Fehlersuche in Auswerteskripten] genutzt. Alle Inhalte, Ergebnisse und Schlussfolgerungen sind meine eigenen. Ich habe alle KI-gestützten Texte und den KI-gestützten Code [wie, z. B. am Originaltext und mit Testfällen] geprüft und übernehme die volle Verantwortung dafür.
