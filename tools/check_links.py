@@ -8,13 +8,16 @@ Usage:  python3 tools/check_links.py            (checks en/, de/, templates/ and
 DOIs are checked against the doi.org handle API, so publishers that block scripts do not matter
 for them. Other links are fetched with a normal GET request. Hosts in BLOCKS_SCRIPTS are known to
 refuse automated visits; a failure there is listed as "check in a browser", not as broken.
+Timeouts and server errors are listed there too, after one retry; only definite failures count as broken.
 
 Exit code: 0 if nothing is broken, 1 if at least one link is broken. Only the standard library is used.
 """
 import concurrent.futures as cf
 import json
 import re
+import socket
 import sys
+import time
 import urllib.error
 import urllib.request
 from collections import defaultdict
@@ -78,7 +81,20 @@ def collect(paths):
 
 
 def check(url):
-    """Return (status, detail). status is 'ok', 'redirect', 'blocked' or 'broken'."""
+    """Return (status, detail). status is 'ok', 'redirect', 'blocked' or 'broken'.
+
+    Only definite failures count as broken: HTTP 404, 410 and other client errors, an unknown host name,
+    or a DOI that is not registered. Timeouts, server errors and refused scripts go to 'blocked'
+    (check in a browser), because they often depend on the network the check runs from.
+    """
+    status, detail = check_once(url)
+    if status == "blocked" and host(url) not in BLOCKS_SCRIPTS:
+        time.sleep(3)
+        status, detail = check_once(url)
+    return status, detail
+
+
+def check_once(url):
     m = DOI_RE.match(url)
     try:
         if m:
@@ -99,14 +115,21 @@ def check(url):
     except urllib.error.HTTPError as e:
         code = e.code
         detail = f"HTTP {code}"
-    except Exception as e:  # timeouts, DNS errors, TLS errors
+        if m and code == 404:
+            return "broken", "DOI not registered"
+    except urllib.error.URLError as e:
+        if isinstance(e.reason, socket.gaierror):
+            return "broken", f"host not found: {host(url)}"
+        code = None
+        detail = f"{type(e.reason).__name__}: {str(e.reason)[:80]}"
+    except Exception as e:  # timeouts, dropped connections, TLS errors
         code = None
         detail = f"{type(e).__name__}: {str(e)[:80]}"
     if host(url) in BLOCKS_SCRIPTS:
         return "blocked", f"{detail} ({BLOCKS_SCRIPTS[host(url)]})"
-    if code in (403, 429, 503) or (code is None and ("Remote" in detail or "Reset" in detail)):
-        return "blocked", f"{detail} (may block scripts or be down for a while; check in a browser)"
-    return "broken", detail
+    if code is not None and 400 <= code < 500 and code not in (401, 403, 429):
+        return "broken", detail
+    return "blocked", f"{detail} (refused the script, timed out or is down for a while; check in a browser)"
 
 
 def main():
@@ -123,7 +146,7 @@ def main():
     titles = {
         "broken": "Broken (fix these)",
         "redirect": "Moved to another host (update the link if the new page is right)",
-        "blocked": "Check in a browser (the site refused the script)",
+        "blocked": "Check in a browser (the site refused the script or did not answer in time)",
     }
     for status in ("broken", "redirect", "blocked"):
         if not groups[status]:
