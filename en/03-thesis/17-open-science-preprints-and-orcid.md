@@ -34,6 +34,7 @@ A preprint is a version of a paper made public before peer review (see the gloss
   - You choose a licence on submission: the arXiv non-exclusive licence or one of several Creative Commons licences (CC BY, CC BY-SA, CC BY-NC-SA, CC BY-NC-ND, CC0). The choice cannot be changed later, so think about it with your co-authors.
   - Once announced, a paper cannot be removed. A withdrawal adds a new version marked as withdrawn; earlier versions stay visible, so check the version carefully before you submit.
   - After publication, add the journal reference and DOI to the arXiv record, and, if allowed, upload the accepted version.
+  - Example: for articles accepted from 4 January 2027, APS (Physical Review) lets you post the accepted manuscript on arXiv as soon as the article is published, with the DOI, the APS copyright notice and the arXiv non-exclusive licence, not a Creative Commons licence. The published version may not be posted anywhere. APS calls this a pilot, so check the current terms.
 - Cite preprints as preprints, and update the citation once the paper is published (see [1.8](../01-literature/08-judging-sources.md)).
 
 **Open access publishing**
@@ -73,6 +74,7 @@ The San Francisco Declaration on Research Assessment (DORA) recommends not using
 - arXiv help pages, endorsement: https://info.arxiv.org/help/endorsement.html ; licences: https://info.arxiv.org/help/license/index.html ; withdrawal: https://info.arxiv.org/help/withdraw.html
 - Projekt DEAL, agreements: https://deal-konsortium.de/vertraege
 - Jisc, Open Policy Finder: https://openpolicyfinder.jisc.ac.uk/
+- APS, Funder Compliance and Article Deposits: https://journals.aps.org/authors/funder-compliance-article-deposits
 - § 38 UrhG (German Copyright Act): https://www.gesetze-im-internet.de/urhg/__38.html
 - cOAlition S, Rights Retention Strategy: https://www.coalition-s.org/rights-retention-strategy/
 - Directory of Open Access Journals: https://doaj.org/ ; bioRxiv: https://www.biorxiv.org/ ; medRxiv: https://www.medrxiv.org/ ; ChemRxiv: https://chemrxiv.org/

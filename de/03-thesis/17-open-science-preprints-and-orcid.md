@@ -34,6 +34,7 @@ Ein Preprint ist eine Fassung eines Artikels, die vor der Begutachtung veröffen
   - Bei der Einreichung wählst du eine Lizenz: die nicht-exklusive arXiv-Lizenz oder eine von mehreren Creative-Commons-Lizenzen (CC BY, CC BY-SA, CC BY-NC-SA, CC BY-NC-ND, CC0). Die Wahl lässt sich später nicht ändern, also besprich sie mit deinen Mitautor\*innen.
   - Ein angekündigter Artikel lässt sich nicht entfernen. Eine Rücknahme fügt eine neue, als zurückgezogen markierte Version hinzu; frühere Versionen bleiben sichtbar, prüfe die Fassung also sorgfältig vor der Einreichung.
   - Ergänze nach der Veröffentlichung Zeitschriftenangabe und DOI im arXiv-Eintrag und lade, falls erlaubt, die akzeptierte Fassung hoch.
+  - Beispiel: Bei Artikeln, die ab dem 4. Januar 2027 angenommen werden, erlaubt die APS (Physical Review), die akzeptierte Fassung gleich bei Erscheinen auf arXiv zu stellen, mit DOI, dem Copyright-Vermerk der APS und der nicht-exklusiven arXiv-Lizenz, nicht mit einer Creative-Commons-Lizenz. Die veröffentlichte Fassung darfst du nirgends hochladen. Die APS nennt die Regel ein Pilotprojekt, prüfe also die aktuellen Bedingungen.
 - Zitiere Preprints als Preprints und aktualisiere das Zitat, sobald der Artikel erschienen ist (siehe [1.8](../01-literature/08-judging-sources.md)).
 
 **Open-Access-Veröffentlichung**
@@ -73,6 +74,7 @@ Die San Francisco Declaration on Research Assessment (DORA) empfiehlt, zeitschri
 - arXiv-Hilfeseiten, Endorsement: https://info.arxiv.org/help/endorsement.html ; Lizenzen: https://info.arxiv.org/help/license/index.html ; Rücknahme: https://info.arxiv.org/help/withdraw.html
 - Projekt DEAL, Verträge: https://deal-konsortium.de/vertraege
 - Jisc, Open Policy Finder: https://openpolicyfinder.jisc.ac.uk/
+- APS, Funder Compliance and Article Deposits (Hinterlegungsregeln): https://journals.aps.org/authors/funder-compliance-article-deposits
 - § 38 UrhG: https://www.gesetze-im-internet.de/urhg/__38.html
 - cOAlition S, Rights Retention Strategy: https://www.coalition-s.org/rights-retention-strategy/
 - Directory of Open Access Journals: https://doaj.org/ ; bioRxiv: https://www.biorxiv.org/ ; medRxiv: https://www.medrxiv.org/ ; ChemRxiv: https://chemrxiv.org/
