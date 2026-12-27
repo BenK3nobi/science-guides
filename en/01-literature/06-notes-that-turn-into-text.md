@@ -25,6 +25,8 @@ A table with one row per paper and one column per aspect you compare. Keep it in
 
 The matrix shows at a glance where results agree, where they conflict and which combinations nobody has studied. This is the raw material for [1.7](07-writing-the-literature-chapter.md).
 
+Template to download: [literature matrix (CSV)](https://benk3nobi.github.io/science-guides/templates/en/literature-matrix.csv).
+
 **Trace every claim**
 
 - Note the citation key and the page or figure for every fact.

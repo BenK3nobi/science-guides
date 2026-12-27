@@ -26,6 +26,8 @@ Supervisors have many duties, and reading a 40-page chapter takes them time. The
 
 Add a short note to each draft: how finished it is, what to look at, what is still missing and the specific questions you have ("Is the argument in 4.2 convincing?"). Smaller pieces sent regularly come back faster than a whole thesis at once.
 
+Template to download: [note to send with a draft, with a list for comments (Markdown)](https://benk3nobi.github.io/science-guides/templates/en/supervisor-draft-note.md).
+
 **Using feedback**
 
 Keep a list of the comments and what you did about each. If you disagree with a comment, say why at the next meeting instead of ignoring it. When several people give conflicting feedback, collect it and discuss it with them together, or ask your main supervisor to decide.

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT (see tools/LICENSE)
-"""Build site/index.html: one bilingual page with every guide from en/ and de/.
+"""Build site/index.html: one bilingual page with every guide from en/ and de/,
+and copy templates/ (same files in en/ and de/) to site/templates/.
 
 Markdown is converted with pandoc (its markdown reader; the gfm reader of pandoc 2.9 crashes), links between .md files
 become in-page routes such as #en-2-3, and everything is embedded in one HTML file.
@@ -10,11 +11,14 @@ become in-page routes such as #en-2-3, and everything is embedded in one HTML fi
 import json
 from html import unescape
 import re
+import shutil
 import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "index.html"
+TEMPLATES = ROOT / "templates"
+TEMPLATE_URL = "https://benk3nobi.github.io/science-guides/templates/"
 
 
 def route_of(path: Path) -> str:
@@ -89,6 +93,8 @@ def build():
 
             def fix(m, f=f):
                 href = m.group(1)
+                if href.startswith(TEMPLATE_URL) and not (TEMPLATES / href[len(TEMPLATE_URL):]).is_file():
+                    problems.append(f"{f.relative_to(ROOT)}: link to a missing template: {href}")
                 if href.startswith(("http://", "https://")):
                     return f'href="{href}" target="_blank" rel="noopener"'
                 if href.endswith(".md"):
@@ -103,7 +109,7 @@ def build():
                 nav[lang].append({"id": r, "title": title, "guides": []})
             elif r.count("-") == 2:
                 nav[lang][-1]["guides"].append({"id": r, "title": title})
-    assert not problems, "formal problems (escape gender stars as \\*; German quotes „…“, English \"…\"):\n" + "\n".join(problems)
+    assert not problems, "formal problems (escape gender stars as \\*; German quotes „…“, English \"…\"; template links must exist):\n" + "\n".join(problems)
     counts = {lang: sum(len(a["guides"]) for a in nav[lang]) for lang in nav}
     assert counts["en"] == counts["de"], f"guide count differs between languages: {counts}"
     data = json.dumps({"pages": pages, "nav": nav}, ensure_ascii=False).replace("</", "<\\/")
@@ -111,6 +117,17 @@ def build():
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(template.replace("{{GUIDES}}", str(counts["en"])).replace("/*DATA*/", data), encoding="utf-8")
     print(f"wrote {OUT.relative_to(ROOT)}: {len(pages)} pages, {counts['en']} guides per language, {OUT.stat().st_size // 1024} KB")
+    copy_templates()
+
+
+def copy_templates():
+    """Copy templates/en and templates/de to site/templates, after checking that both hold the same files."""
+    names = {lang: sorted(p.name for p in (TEMPLATES / lang).iterdir() if p.is_file()) for lang in ("en", "de")}
+    assert names["en"] == names["de"], f"templates differ between languages: {names}"
+    dest = OUT.parent / "templates"
+    shutil.rmtree(dest, ignore_errors=True)
+    shutil.copytree(TEMPLATES, dest)
+    print(f"copied {len(names['en'])} templates per language to {dest.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

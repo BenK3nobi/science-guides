@@ -24,6 +24,8 @@ Beispiele, Dezember 2026; prüfe deine eigenen:
 
 > Ich habe [Werkzeug, Modell/Version] im Zeitraum [Daten] für [Zweck, z. B. sprachliche Überarbeitung der Kapitel 2–4 und Fehlersuche in Auswerteskripten] genutzt. Alle Inhalte, Ergebnisse und Schlussfolgerungen sind meine eigenen. Ich habe alle KI-gestützten Texte und Codes [wie, z. B. am Originaltext und mit Testfällen] geprüft und übernehme die volle Verantwortung dafür.
 
+Vorlage zum Herunterladen: [Erklärung (Markdown)](https://benk3nobi.github.io/science-guides/templates/de/ai-declaration.md).
+
 **In Deutschland**
 
 - Prüfe, ob deine Promotionsordnung oder die KI-Richtlinie deiner Hochschule den Wortlaut vorgibt und ob die KI-Erklärung Teil der eidesstattlichen Erklärung ist, die du unterschreibst (siehe [3.11](../03-thesis/11-final-checks-and-submission.md)).

@@ -24,6 +24,8 @@
 | 2026-12-23 | … | Abstract-Entwurf umformulieren | Kapitel 1 | mit Original verglichen, Sinn unverändert |
 | 2027-01-10 | … | Fehler im Fit-Skript finden | `fit.py`, Commit `a1b2c3d` | Test mit synthetischen Daten |
 
+Vorlage zum Herunterladen: [KI-Protokoll (CSV)](https://benk3nobi.github.io/science-guides/templates/de/ai-log.csv), mit einer zusätzlichen Spalte dafür, wo du Prompt und Antwort vollständig gespeichert hast.
+
 **Wie du es führst**
 
 - Eine Tabelle oder eine Markdown-Datei in deinem Projektordner oder ein Abschnitt in deinem Laborbuch (siehe [3.15](../03-thesis/15-keeping-a-lab-journal.md)).

@@ -1,0 +1,3 @@
+﻿Date,Tool + model/version,Purpose,Where used,Checked how,Prompt and answer saved at
+2026-12-23,[tool + model/version],rephrase abstract draft,chapter 1,"compared with original, meaning unchanged",
+2027-01-10,[tool + model/version],find bug in fit script,"fit.py, commit a1b2c3d",test with synthetic data,ai-log/2027-01-10-fit.md

@@ -1,0 +1,3 @@
+﻿Datum;Werkzeug + Modell/Version;Zweck;Wo genutzt;Wie geprüft;Prompt und Antwort gespeichert unter
+2026-12-23;[Werkzeug + Modell/Version];Abstract-Entwurf umformulieren;Kapitel 1;mit Original verglichen, Sinn unverändert;
+2027-01-10;[Werkzeug + Modell/Version];Fehler im Fit-Skript finden;fit.py, Commit a1b2c3d;Test mit synthetischen Daten;ki-protokoll/2027-01-10-fit.md

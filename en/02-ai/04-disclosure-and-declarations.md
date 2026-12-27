@@ -24,6 +24,8 @@ Examples, December 2026; check your own:
 
 > I used [tool, model/version] between [dates] for [purpose, e.g. language editing of chapters 2–4 and debugging of analysis scripts]. All content, results and conclusions are my own. I checked all AI-assisted text and code [how, e.g. against the original text and with test cases] and take full responsibility for them.
 
+Template to download: [declaration (Markdown)](https://benk3nobi.github.io/science-guides/templates/en/ai-declaration.md).
+
 **In Germany**
 
 - Check whether your Promotionsordnung or your university's AI guidance prescribes the wording, and whether the AI declaration is part of the statutory declaration you sign (see [3.11](../03-thesis/11-final-checks-and-submission.md)).

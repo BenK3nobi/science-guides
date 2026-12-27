@@ -24,6 +24,8 @@
 | 2026-12-23 | … | rephrase abstract draft | chapter 1 | compared with original, meaning unchanged |
 | 2027-01-10 | … | find bug in fit script | `fit.py`, commit `a1b2c3d` | test with synthetic data |
 
+Template to download: [AI log (CSV)](https://benk3nobi.github.io/science-guides/templates/en/ai-log.csv), with an extra column for where you saved the full prompt and answer.
+
 **How to keep it**
 
 - A spreadsheet or a Markdown file in your project folder, or a section in your lab journal (see [3.15](../03-thesis/15-keeping-a-lab-journal.md)).

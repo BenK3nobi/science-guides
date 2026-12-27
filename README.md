@@ -18,7 +18,8 @@ en/01-literature/            area README and one file per guide (1.1, 1.2, …)
 en/02-ai/
 en/03-thesis/
 de/…                         the same files in German
-tools/build_site.py          builds site/index.html from en/ and de/
+templates/en/, templates/de/  literature matrix, AI log, AI declaration, note for a draft
+tools/build_site.py          builds site/index.html from en/ and de/, copies templates/ to site/
 tools/template.html          page template
 ```
 
@@ -42,7 +43,7 @@ This writes `site/index.html`, a single page that works offline. The build stops
 
 © 2026 Benedikt Schmitz.
 
-The guides in `en/` and `de/` are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE). You may share and adapt them, also commercially, if you give appropriate credit, link to the licence and indicate if changes were made.
+The guides in `en/` and `de/` and the templates in `templates/` are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE). You may share and adapt them, also commercially, if you give appropriate credit, link to the licence and indicate if changes were made.
 
 The build tools in `tools/` (the build script and the page template, including its JavaScript) are licensed under the MIT License; see [`tools/LICENSE`](tools/LICENSE).
 

@@ -25,6 +25,8 @@ Eine Tabelle mit einer Zeile pro Artikel und einer Spalte pro Gesichtspunkt, den
 
 Die Matrix zeigt auf einen Blick, wo Ergebnisse übereinstimmen, wo sie sich widersprechen und welche Kombinationen niemand untersucht hat. Das ist das Rohmaterial für [1.7](07-writing-the-literature-chapter.md).
 
+Vorlage zum Herunterladen: [Literaturmatrix (CSV)](https://benk3nobi.github.io/science-guides/templates/de/literature-matrix.csv).
+
 **Jede Aussage zurückverfolgen**
 
 - Notiere zu jeder Tatsache den Zitierschlüssel und die Seite oder Abbildung.

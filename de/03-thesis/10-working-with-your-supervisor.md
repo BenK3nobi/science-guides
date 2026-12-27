@@ -26,6 +26,8 @@ Betreuende haben viele Aufgaben, und ein Kapitel mit 40 Seiten zu lesen kostet s
 
 Leg jedem Entwurf eine kurze Notiz bei: wie fertig er ist, worauf geachtet werden soll, was noch fehlt und deine konkreten Fragen („Überzeugt das Argument in 4.2?“). Kleinere Teile, regelmäßig geschickt, kommen schneller zurück als eine ganze Arbeit auf einmal.
 
+Vorlage zum Herunterladen: [Notiz zum Entwurf, mit Liste für Kommentare (Markdown)](https://benk3nobi.github.io/science-guides/templates/de/supervisor-draft-note.md).
+
 **Mit Rückmeldungen umgehen**
 
 Führe eine Liste der Kommentare und was du mit jedem gemacht hast. Wenn du einem Kommentar nicht folgst, sag beim nächsten Treffen warum, statt ihn zu übergehen. Wenn mehrere Personen sich widersprechen, sammle die Rückmeldungen und besprich sie gemeinsam mit ihnen, oder bitte deine Hauptbetreuung zu entscheiden.
