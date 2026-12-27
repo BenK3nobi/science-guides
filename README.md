@@ -22,6 +22,7 @@ templates/en/, templates/de/  literature matrix, AI log, AI declaration, note fo
 tools/build_site.py          builds site/index.html from en/ and de/, copies templates/ to site/
 tools/template.html          page template
 tools/check_links.py         checks every web link
+tools/check_parity.py        checks that en/ and de/ match (run by the build)
 ```
 
 ## Building the site
@@ -32,7 +33,7 @@ Requirements: Python 3 and pandoc 2.9.2.1 (newer pandoc versions are untested).
 python3 tools/build_site.py
 ```
 
-This writes `site/index.html`, a single page that works offline, and copies `templates/` to `site/templates/`. The build stops if the English and German guides differ in number, if the two template folders hold different files, if a guide links to a missing template, or on broken emphasis, wrong quotation marks (German „…“, English "…") or unescaped gender stars. A push to `main` builds and deploys the site through `.github/workflows/pages.yml`.
+This writes `site/index.html`, a single page that works offline, and copies `templates/` to `site/templates/`. The build stops if the English and German guides differ in structure or facts (headings, bold labels, list items, table rows, numbers, web addresses or links; see `tools/check_parity.py`), if they differ in number, if the two template folders hold different files, if a guide links to a missing template, or on broken emphasis, wrong quotation marks (German „…“, English "…") or unescaped gender stars. A push to `main` builds and deploys the site through `.github/workflows/pages.yml`.
 
 ## Checking links
 

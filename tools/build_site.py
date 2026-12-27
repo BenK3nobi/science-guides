@@ -13,7 +13,11 @@ from html import unescape
 import re
 import shutil
 import subprocess
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import check_parity  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "index.html"
@@ -82,6 +86,8 @@ def wrong_quotes(html: str, lang: str) -> list:
 
 
 def build():
+    parity = check_parity.check()
+    assert not parity, "EN/DE differ (see tools/check_parity.py):\n" + "\n".join(parity)
     pages, nav, problems = {}, {}, []
     for lang in ("en", "de"):
         files = [ROOT / lang / "00-start-here.md"] + sorted((ROOT / lang).glob("0[1-9]-*/*.md"), key=lambda p: (p.parent.name, p.name != "README.md", p.name))
