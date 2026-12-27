@@ -40,7 +40,7 @@ This writes `site/index.html`, a single page that works offline, and copies `tem
 python3 tools/check_links.py
 ```
 
-Checks every web link in `en/`, `de/`, `templates/` and this README (Python standard library only, about 5 seconds). DOIs are checked in the doi.org register. The report lists broken links, links that moved to another site, and links to sites that refuse scripts, which need a check in a browser. The exit code is 1 only if a link is broken.
+Checks every web link in `en/`, `de/`, `templates/` and this README (Python standard library only, about 5 seconds). DOIs are checked in the doi.org register. The report lists broken links, links that moved to another site, and links to sites that refuse scripts, which need a check in a browser. The exit code is 1 only if a link is broken. `.github/workflows/links.yml` runs the check on the 1st of each month and shows the report in the run summary.
 
 ## Conventions
 
